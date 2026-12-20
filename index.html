@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Умная стирка — проверка совместимости вещей</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧺 Умная стирка</h1>
+            <p>Добавь вещи в корзину, чтобы узнать, можно ли стирать их вместе</p>
+        </header>
+
+        <section class="form-card">
+            <div class="photo-upload">
+                <label for="photoInput" class="photo-btn">📷 Загрузить фото вещи (ИИ-анализ)</label>
+                <input type="file" id="photoInput" accept="image/*" hidden>
+                <div id="photoPreviewBox" class="photo-preview hidden">
+                    <img id="photoPreview" alt="Предпросмотр">
+                    <span id="aiStatus">Готово к анализу</span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="itemName">Что стираем?</label>
+                <input type="text" id="itemName" placeholder="Например: Красная футболка или Белые шерстяные носки">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="itemColor">Цвет</label>
+                    <select id="itemColor">
+                        <option value="white">Белый</option>
+                        <option value="light">Светлый / Бежевый / Серый</option>
+                        <option value="red">Красный / Бордовый / Розовый</option>
+                        <option value="yellow">Жёлтый / Оранжевый</option>
+                        <option value="green">Зелёный</option>
+                        <option value="blue">Синий / Голубой</option>
+                        <option value="purple">Фиолетовый</option>
+                        <option value="dark">Тёмный / Чёрный</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="itemFabric">Тип ткани</label>
+                    <select id="itemFabric">
+                        <option value="cotton">Хлопок / Лён</option>
+                        <option value="synthetics">Синтетика</option>
+                        <option value="denim">Джинса</option>
+                        <option value="wool">Шерсть / Кашемир</option>
+                        <option value="delicate">Шёлк / Деликатные ткани</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="addBtn" class="btn-primary">+ Добавить в корзину</button>
+        </section>
+
+        <section class="basket-card">
+            <div class="basket-header">
+                <h2>Корзина стирки (<span id="count">0</span>)</h2>
+                <button id="clearBtn" class="btn-text">Очистить</button>
+            </div>
+            <ul id="basketList" class="basket-list">
+                <li class="empty-msg">Корзина пуста. Добавь минимум две вещи.</li>
+            </ul>
+        </section>
+
+        <section id="resultBox" class="result-card hidden"></section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

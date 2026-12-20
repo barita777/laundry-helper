@@ -1,0 +1,251 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    color: #1e293b;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 560px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+header h1 {
+    font-size: 28px;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+header p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.form-card, .basket-card, .result-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    margin-bottom: 18px;
+}
+
+.photo-upload {
+    margin-bottom: 16px;
+}
+
+.photo-btn {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    border: 2px dashed #93c5fd;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.photo-btn:hover {
+    background: #dbeafe;
+}
+
+.photo-preview {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+    padding: 8px;
+    background: #f8fafc;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+.photo-preview.hidden {
+    display: none;
+}
+
+.photo-preview img {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+#aiStatus {
+    font-size: 13px;
+    color: #475569;
+    font-weight: 500;
+}
+
+.form-group {
+    margin-bottom: 14px;
+    flex: 1;
+}
+
+.form-row {
+    display: flex;
+    gap: 12px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #475569;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #f8fafc;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #3b82f6;
+    background: #fff;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+}
+
+.basket-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.basket-header h2 {
+    font-size: 18px;
+}
+
+.btn-text {
+    background: none;
+    border: none;
+    color: #ef4444;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.basket-list {
+    list-style: none;
+}
+
+.basket-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    background: #f8fafc;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.item-info strong {
+    display: block;
+    font-size: 15px;
+}
+
+.item-info span {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.remove-btn {
+    background: #fee2e2;
+    color: #dc2626;
+    border: none;
+    border-radius: 8px;
+    padding: 4px 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.empty-msg {
+    color: #94a3b8;
+    text-align: center;
+    padding: 16px 0;
+    font-size: 14px;
+}
+
+.result-card.hidden {
+    display: none;
+}
+
+.result-ok {
+    border-left: 6px solid #22c55e;
+    background: #f0fdf4;
+}
+
+.result-warn {
+    border-left: 6px solid #f59e0b;
+    background: #fffbeb;
+}
+
+.result-bad {
+    border-left: 6px solid #ef4444;
+    background: #fef2f2;
+}
+
+.result-card h3 {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.result-card ul {
+    padding-left: 18px;
+    margin-top: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.mode-badge {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 12px;
+    background: rgba(0, 0, 0, 0.06);
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+@media (max-width: 480px) {
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
